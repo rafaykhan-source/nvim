@@ -25,8 +25,8 @@ set.swapfile = false
 
 set.clipboard = "unnamedplus"
 
-set.autocomplete = true
-set.completeopt = "menu,popup,noselect"
+-- set.autocomplete = true
+-- set.completeopt = "menuone,popup,fuzzy,noselect"
 
 set.showmode = false
 set.winborder = "rounded"

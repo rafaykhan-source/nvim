@@ -19,6 +19,11 @@ vim.lsp.enable({
 
 vim.lsp.enable({
 	"ts_ls",
+	"tailwindcss",
 	"eslint",
 	"svelte",
+})
+
+vim.lsp.enable({
+	"bashls",
 })

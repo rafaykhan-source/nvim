@@ -1,29 +1,29 @@
 vim.lsp.enable({
-	"lua_ls",
-	"stylua",
+  'lua_ls',
+  'stylua',
 })
 
 vim.lsp.enable({
-	"ruff",
-	"ty",
+  'ruff',
+  'ty',
 })
 
 vim.lsp.enable({
-	"rumdl",
-	"marksman",
+  'rumdl',
+  'marksman',
 })
 
 vim.lsp.enable({
-	"tinymist",
+  'tinymist',
 })
 
 vim.lsp.enable({
-	"ts_ls",
-	"tailwindcss",
-	"eslint",
-	"svelte",
+  'ts_ls',
+  'tailwindcss',
+  'eslint',
+  'svelte',
 })
 
 vim.lsp.enable({
-	"bashls",
+  'bashls',
 })

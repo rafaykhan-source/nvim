@@ -4,8 +4,8 @@ set.number = true
 set.relativenumber = true
 set.cursorline = true
 set.wrap = false
-set.colorcolumn = "+1"
-set.signcolumn = "yes:1"
+set.colorcolumn = '+1'
+set.signcolumn = 'yes:1'
 set.textwidth = 80
 set.scrolloff = 16
 
@@ -23,11 +23,10 @@ set.confirm = true
 set.undofile = true
 set.swapfile = false
 
-set.clipboard = "unnamedplus"
+set.clipboard = 'unnamedplus'
 
 -- set.autocomplete = true
 -- set.completeopt = "menuone,popup,fuzzy,noselect"
 
 set.showmode = false
-set.winborder = "rounded"
-
+set.winborder = 'rounded'

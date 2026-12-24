@@ -1,5 +1,13 @@
 {
   "plugins": {
+    "blink.cmp": {
+      "rev": "450825b13c2a0053ce045c7401593e55343aa8db",
+      "src": "https://github.com/saghen/blink.cmp"
+    },
+    "blink.lib": {
+      "rev": "e53ebc7dbb1794c97788c85c7c6100c0403ff586",
+      "src": "https://github.com/saghen/blink.lib"
+    },
     "gitsigns.nvim": {
       "rev": "af9d944f1975414b5642cc189fb80af65f04d547",
       "src": "https://github.com/lewis6991/gitsigns.nvim"

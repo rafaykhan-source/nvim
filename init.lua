@@ -21,8 +21,8 @@ vim.pack.add({
   gh('chomosuke/typst-preview.nvim'),
   gh('folke/which-key.nvim'),
   gh('tpope/vim-fugitive'),
-  -- gh('saghen/blink.lib'),
-  -- gh('saghen/blink.cmp'),
+  gh('saghen/blink.lib'),
+  gh('saghen/blink.cmp'),
 })
 
 vim.cmd.packadd('nvim.undotree')
@@ -41,22 +41,22 @@ require('mini.files').setup({
   },
 })
 
--- local cmp = require('blink.cmp')
--- cmp.build():pwait()
--- cmp.setup({
---   completion = {
---     list = {
---       selection = {
---         preselect = true,
---         auto_insert = false,
---       },
---     },
---   },
---   keymap = {
---     preset = 'default',
---     ['<CR>'] = { 'accept', 'fallback' },
---   },
--- })
+local cmp = require('blink.cmp')
+cmp.build():pwait()
+cmp.setup({
+  completion = {
+    list = {
+      selection = {
+        preselect = true,
+        auto_insert = false,
+      },
+    },
+  },
+  keymap = {
+    preset = 'default',
+    ['<CR>'] = { 'accept', 'fallback' },
+  },
+})
 
 require('snacks').setup({})
 require('render-markdown').setup({

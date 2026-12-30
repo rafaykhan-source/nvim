@@ -3,9 +3,8 @@ require('vim._core.ui2').enable()
 require('options')
 require('keymaps')
 
-local gh = function(s)
-  return 'https://github.com/' .. s
-end
+local utils = require('utils')
+local gh = utils.get_github_repository_url
 
 vim.pack.add({
   gh('neovim/nvim-lspconfig'),

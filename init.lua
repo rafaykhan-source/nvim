@@ -56,6 +56,7 @@ cmp.setup({
     preset = 'default',
     ['<CR>'] = { 'accept', 'fallback' },
   },
+  fuzzy = { implementation = 'lua' },
 })
 
 require('snacks').setup({})

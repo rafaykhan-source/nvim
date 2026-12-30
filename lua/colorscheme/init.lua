@@ -10,7 +10,12 @@ local get_colorscheme = function()
   local colorscheme = 'catppuccin'
 
   local installed = vim.pack.get()
-  local enabled = vim.iter(installed):filter(function(x) return x.active end):totable()
+  local enabled = vim
+    .iter(installed)
+    :filter(function(x)
+      return x.active
+    end)
+    :totable()
 
   local themes = vim
     .iter(enabled)

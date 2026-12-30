@@ -12,36 +12,31 @@ end, {
 
 keymap('n', '<Leader>e', function()
   MiniFiles.open()
-end,
-{
+end, {
   desc = '[E]xplorer',
 })
 
 keymap('n', '<Leader>f', function()
   MiniPick.builtin.files()
-end,
-{
+end, {
   desc = '[F]ile Picker',
 })
 
 keymap('n', '<Leader>/', function()
   MiniPick.builtin.grep_live()
-end,
-{
+end, {
   desc = 'Grep Search',
 })
 
 keymap('n', '<Leader>h', function()
   MiniPick.builtin.help()
-end,
-{
+end, {
   desc = '[H]elp',
 })
 
 keymap('n', '<Leader>g', function()
   Snacks.gitbrowse()
-end,
-{
+end, {
   desc = '[G]it Browse',
 })
 

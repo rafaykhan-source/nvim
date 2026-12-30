@@ -1,5 +1,7 @@
 require('vim._core.ui2').enable()
 
+require('colorscheme')
+require('lsp')
 require('options')
 require('keymaps')
 
@@ -7,8 +9,6 @@ local utils = require('utils')
 local gh = utils.get_github_repository_url
 
 vim.pack.add({
-  gh('neovim/nvim-lspconfig'),
-  gh('folke/tokyonight.nvim'),
   gh('windwp/nvim-autopairs'),
   gh('lewis6991/gitsigns.nvim'),
   gh('nvim-mini/mini.icons'),
@@ -25,9 +25,7 @@ vim.pack.add({
 })
 
 vim.cmd.packadd('nvim.undotree')
-require('lsp')
 
-vim.cmd.colorscheme('tokyonight')
 require('nvim-autopairs').setup()
 
 require('mini.icons').setup()

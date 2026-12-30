@@ -1,3 +1,10 @@
+local utils = require('utils')
+local gh = utils.get_github_repository_url
+
+vim.pack.add({
+  gh('neovim/nvim-lspconfig'),
+})
+
 vim.lsp.enable({
   'lua_ls',
   'stylua',
@@ -27,3 +34,5 @@ vim.lsp.enable({
 vim.lsp.enable({
   'bashls',
 })
+
+vim.lsp.enable({ 'yamlls' })
